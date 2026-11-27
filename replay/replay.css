@@ -64,6 +64,7 @@
   width: 100%;
   height: auto;
   aspect-ratio: 8 / 5;
+  scroll-margin-top: 12px;
   background: var(--ink-2);
   border: 1px solid var(--dark-line);
 }
@@ -76,6 +77,87 @@
   font-size: 14px;
   text-decoration: underline;
   text-underline-offset: 0.25em;
+}
+
+.replay-chapters {
+  margin-top: clamp(20px, 4vw, 36px);
+  border-block: 1px solid var(--dark-line);
+}
+
+.replay-chapters summary {
+  min-height: 48px;
+  padding: 13px 4px;
+  cursor: pointer;
+  font-size: clamp(17px, 2vw, 22px);
+  font-weight: 750;
+}
+
+.replay-chapters summary::marker {
+  color: var(--green);
+}
+
+.replay-chapter-groups {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px 32px;
+  padding-block: 8px 20px;
+}
+
+.replay-chapter-group h2 {
+  margin: 0 0 4px;
+  padding-inline: 4px;
+  color: var(--replay-on-dark);
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.45;
+}
+
+.replay-chapter-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.replay-chapter-group li + li {
+  border-top: 1px solid var(--dark-line);
+}
+
+.replay-chapter-group a {
+  display: grid;
+  grid-template-columns: 5.25ch minmax(0, 1fr);
+  align-items: baseline;
+  gap: 10px;
+  min-height: 44px;
+  padding: 11px 4px 10px;
+  font-size: 15px;
+  line-height: 1.45;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.replay-chapter-group time {
+  color: var(--green);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.replay-chapter-group a:focus-visible span {
+  text-decoration: underline;
+  text-underline-offset: 0.19em;
+}
+
+@media (hover: hover) {
+  .replay-chapter-group a:hover span {
+    text-decoration: underline;
+    text-underline-offset: 0.19em;
+  }
+}
+
+@media (min-width: 720px) {
+  .replay-chapter-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .replay-form-section {
