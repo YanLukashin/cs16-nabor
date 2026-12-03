@@ -5,3 +5,7 @@
 ## Запись эфира 26 ноября
 
 Статическая [страница с видео и полной анкетой](https://yanlukashin.github.io/cs16-nabor/replay/) хранится в `replay/`. Видео загружается из Yandex Object Storage. Форма использует тот же реестр заявок, что и `apply/`.
+
+## Запись эфира 2 декабря
+
+[Крипта в портфеле — вопросы Евгению Потапову](https://yanlukashin.github.io/cs16-nabor/replay-december/). Страница в `replay-december/` использует общие стили, перемотку и анкету ноябрьского эфира. Видео хранится в Yandex Object Storage.
